@@ -1,9 +1,9 @@
 ---
-name: natural-chinese-writing
-description: Rewrite Chinese replies, product notes, Feishu documents, summaries, and reviews into natural, direct prose with a real point of view. Use when the user asks to reduce AI-like writing, make text feel more human, less templated, more conversational, or more like their own voice while preserving facts, uncertainty, and intent.
+name: outbound-writing
+description: Draft or rewrite Chinese text that other people will read under the user's name (replies, messages, weekly updates, product notes, Feishu documents, reviews) so it reads like the author, with the point of view first, facts and uncertainty preserved, and no filler. Use when the user asks to draft a reply or message, reduce AI-like writing, or make text sound more like their own voice. Not for explaining an AI answer to the user themselves; for writing or polishing a long article use longform-polish.
 ---
 
-# 自然中文表达
+# 写给别人看的文字
 
 把话写得像一个了解事情、愿意承担判断的人在说，而不是把信息排成一份无风险的摘要。目标是清楚、直接、有分寸；不是规避 AI 检测，也不是强行口语化。
 

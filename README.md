@@ -10,8 +10,8 @@ Agent Skills for Chinese writing, article illustration, and turning recordings i
 
 **写作**
 
-- [`natural-chinese-writing`](skills/natural-chinese-writing/)：把中文回复、产品说明、周报改得直接、有判断，保留原文的事实和不确定性。
-- [`longform-polish`](skills/longform-polish/)：把写完的中文长文改到能发出去。按事实、结构、语感、术语括注、标点、排版的顺序一层一层改，每层改完先汇报。
+- [`outbound-writing`](skills/outbound-writing/)：起草或改写要给别人看的中文消息、回复、周报和产品说明，写成像你本人在说：先说判断，保留原文的事实和不确定性。
+- [`longform-polish`](skills/longform-polish/)：从头写一篇中文长文，或把写完的长文改到能发出去。按事实、结构、语感、术语括注、标点、排版的顺序一层一层改，每层改完先汇报。
 - [`native-english-review`](skills/native-english-review/)：找出英文稿里母语者不会那么说的句子，分成「语法不成立」和「能懂但不地道」两档列清单，不直接改稿。
 
 **文章配图**

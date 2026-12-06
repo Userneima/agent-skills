@@ -1,0 +1,4 @@
+interface:
+  display_name: "写给别人看的文字"
+  short_description: "起草或改写署你名、给别人看的中文消息和文档，写成像你本人在说，保留事实和判断。"
+  default_prompt: "Use $outbound-writing to draft or rewrite this Chinese text that others will read under my name, so it reads like me while preserving facts and uncertainty."
