@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人网站"
+  short_description: "通过访谈找出有辨识度的个人经历，做出可浏览的个人网站初稿，再根据反馈调整"
+  default_prompt: "请用 $personal-website 帮我做一个个人网站，让我看到第一版以后再一起改。"

@@ -1,12 +1,17 @@
 # agent-skills
 
-中文写作、文章配图和录音整理用的 Agent Skills，在 Claude Code 和 Codex 上日常使用。
+用 AI 做个人网站、写中文、给文章配图和整理录音的 Agent Skills。
 
-Agent Skills for Chinese writing, article illustration, and turning recordings into notes. Skill content is in Chinese.
+Agent Skills for building personal websites, Chinese writing, article illustration, and turning recordings into notes. Skill content is in Chinese.
 
 每个 skill 里的规则都来自一次真实的失败：结果看着正常，其实是错的。skill 里写了当时怎么发现的、该怎么做，所以同一个坑不会再踩一次。
 
 ## 里面有什么
+
+**个人网站**
+
+- [我怎么把一页简历做成了章鱼烧摊](skills/personal-website/references/guide.md)。给想动手的人，里面有可以直接发给 AI 的话，也讲了怎么让 AI 把小房间改成记忆里的工厂大院。
+- [personal-website](skills/personal-website/SKILL.md) 给 AI 用。把整个 `personal-website` 文件夹放进工具的技能目录，再告诉它“用 personal-website 帮我做一个能点的首页，缺的内容先问我”。这个 Skill 不依赖特定建站框架。
 
 **写作**
 
