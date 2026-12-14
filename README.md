@@ -10,6 +10,8 @@ Agent Skills for building personal websites, Chinese writing, article illustrati
 
 **个人网站**
 
+- [视频跟做提示词](skills/personal-website/references/tutorial.md) · [下载可点击示例](skills/personal-website/assets/stall.html)。下载 HTML 后直接用浏览器打开。
+
 - [我怎么把一页简历做成了章鱼烧摊](skills/personal-website/references/guide.md)。给想动手的人，里面有可以直接发给 AI 的话，也讲了怎么让 AI 把小房间改成记忆里的工厂大院。
 - [personal-website](skills/personal-website/SKILL.md) 给 AI 用。把整个 `personal-website` 文件夹放进工具的技能目录，再告诉它“用 personal-website 帮我做一个能点的首页，缺的内容先问我”。这个 Skill 不依赖特定建站框架。
 
